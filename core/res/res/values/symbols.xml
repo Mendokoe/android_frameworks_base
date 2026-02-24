@@ -6351,4 +6351,8 @@
   <java-symbol type="string" name="config_avium_hide_sysapp_notifs_default" />
   <java-symbol type="string" name="config_avium_disable_sensor_apps_default" />
 
+    <java-symbol type="string" name="network_traffic_enabled" />
+    <java-symbol type="string" name="network_traffic_autohide" />
+    <java-symbol type="string" name="network_traffic_enabled" />
+    <java-symbol type="string" name="network_traffic_autohide" />
 </resources>

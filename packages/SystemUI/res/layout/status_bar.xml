@@ -159,6 +159,16 @@
                     android:layout_marginEnd="@dimen/status_bar_user_chip_end_margin"
                     layout="@layout/status_bar_user_chip_container" />
 
+                <com.android.systemui.statusbar.NetworkTraffic
+                    android:id="@+id/network_traffic"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center_vertical|end"
+                    android:maxLines="2"
+                    android:paddingEnd="2dp"
+                    android:textColor="#ffffff"
+                    android:textSize="10sp"
+                    android:visibility="gone" />
                 <include layout="@layout/system_icons"
                      android:layout_gravity="center_vertical"
                      android:layout_width="wrap_content"

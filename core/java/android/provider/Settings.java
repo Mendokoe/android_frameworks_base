@@ -4276,6 +4276,23 @@ public final class Settings {
         private static final float DEFAULT_FONT_SCALE = 1.0f;
         private static final int DEFAULT_FONT_WEIGHT = 0;
 
+    /** @hide */
+    public static final String NETWORK_TRAFFIC_ENABLED = "network_traffic_enabled";
+    /** @hide */
+    public static final String NETWORK_TRAFFIC_MODE = "network_traffic_mode";
+    /** @hide */
+    public static final String NETWORK_TRAFFIC_AUTOHIDE = "network_traffic_autohide";
+    /** @hide */
+    public static final String NETWORK_TRAFFIC_AUTOHIDE_THRESHOLD = "network_traffic_autohide_threshold";
+    /** @hide */
+    public static final String NETWORK_TRAFFIC_UNITS = "network_traffic_units";
+    /** @hide */
+    public static final String NETWORK_TRAFFIC_REFRESH_INTERVAL = "network_traffic_refresh_interval";
+    /** @hide */
+    public static final String NETWORK_TRAFFIC_HIDEARROW = "network_traffic_hidearrow";
+
+    // constant bawaan lainnya lanjut di bawah sini
+
         /**
          * The content:// style URL for this table
          */
@@ -4330,6 +4347,7 @@ public final class Settings {
 
             // At one time in System, then Global, but now back in Secure
             MOVED_TO_SECURE.add(Secure.INSTALL_NON_MARKET_APPS);
+
         }
 
         @UnsupportedAppUsage(maxTargetSdk = Build.VERSION_CODES.R, trackingBug = 170729553)
@@ -9311,8 +9329,10 @@ public final class Settings {
         @Readable
         public static final String ZEN_DURATION = "zen_duration";
 
-        /** @hide */ public static final int ZEN_DURATION_PROMPT = -1;
-        /** @hide */ public static final int ZEN_DURATION_FOREVER = 0;
+        /** @hide */
+        public static final int ZEN_DURATION_PROMPT = -1;
+        /** @hide */
+        public static final int ZEN_DURATION_FOREVER = 0;
 
         /**
          * Whether the in call notification is enabled to play sound during calls.  The value is
@@ -18309,8 +18329,10 @@ public final class Settings {
         @Readable
         public static final String EMULATE_DISPLAY_CUTOUT = "emulate_display_cutout";
 
-        /** @hide */ public static final int EMULATE_DISPLAY_CUTOUT_OFF = 0;
-        /** @hide */ public static final int EMULATE_DISPLAY_CUTOUT_ON = 1;
+        /** @hide */
+        public static final int EMULATE_DISPLAY_CUTOUT_OFF = 0;
+        /** @hide */
+        public static final int EMULATE_DISPLAY_CUTOUT_ON = 1;
 
         /**
          * A colon separated list of keys for Settings Slices.
@@ -18412,14 +18434,16 @@ public final class Settings {
         public static final String CONNECTED_APPS_DISALLOWED_PACKAGES =
                 "connected_apps_disallowed_packages";
 
-        /** @hide */ public static String zenModeToString(int mode) {
+        /** @hide */
+        public static String zenModeToString(int mode) {
             if (mode == ZEN_MODE_IMPORTANT_INTERRUPTIONS) return "ZEN_MODE_IMPORTANT_INTERRUPTIONS";
             if (mode == ZEN_MODE_ALARMS) return "ZEN_MODE_ALARMS";
             if (mode == ZEN_MODE_NO_INTERRUPTIONS) return "ZEN_MODE_NO_INTERRUPTIONS";
             return "ZEN_MODE_OFF";
         }
 
-        /** @hide */ public static boolean isValidZenMode(int value) {
+        /** @hide */
+        public static boolean isValidZenMode(int value) {
             switch (value) {
                 case Global.ZEN_MODE_OFF:
                 case Global.ZEN_MODE_IMPORTANT_INTERRUPTIONS:
